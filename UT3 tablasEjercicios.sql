@@ -125,7 +125,7 @@ create table if not exists departamento(
     id_personal int not null
 		-- constraint fk_personal foreign key(id_personal)
 -- 			references personal (id_personal)
--- 	on update cascade on delete no action 			
+	-- on update cascade on delete no action 			
 ); 
 
 create table if not exists personal(
